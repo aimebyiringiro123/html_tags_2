@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>span and div tag</title>
+</head>
+<body>
+    <!-------------------use of span and div tags and the different--------->
+    <!--- The <span> and <div> tags are both HTML elements used for grouping and styling content, but they serve different purposes and have different characteristics: --->
+    <!---1. Purpose:-->
+    <!--- <span>: The <span> tag is an inline element used to group small portions of text or other inline elements within a larger block of content. It does not create a new block-level structure. --->
+    <!--- <div>: The <div> tag is a block-level element used to group larger sections of content. It creates a new block-level structure, which means it starts on a new line and takes up the full width available. --->
+    
+
+    <h1><span style="background-color: tomato;">this a span text</span></h1>
+
+    <h1><div style="background-color: aqua;">this is a span text</div></h1>
+
+
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi omnis placeat, sit totam et aliquam architecto nesciunt aspernatur repellendus! Doloremque rerum repellendus sequi magni? <span style="background-color: wheat;">Pariatur cupiditate quisquam voluptate! Illo, iste.</span></p>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Autem iusto, <div style="background-color: wheat;">velit ut voluptates dolorem sint vel eligendi assumenda a voluptatibus maxime dolores, qui possimus ratione maiores reiciendis itaque officiis natus.</div></p>
+
+        <br>
+<!----============================---- lists ---==================================---->
+
+
+<!-------------------------unordered lists-------------->
+<h4>groceries</h4>
+<ul>
+    <li>coffee</li>
+    <li>milk</li>
+    <li>bread</li>
+    <li>tea</li>
+
+    <ul>
+        <li>fruits</li>
+        <li>water</li>
+        <li>vegetables</li>
+    </ul>
+</ul>
+
+<!-------------------------ordered lists-------------->
+<h4>top 5 movies</h4>
+<ol>
+    <li>inception</li>
+    <li>interstellar</li>
+    <li>the dark knight</li>
+    <li>the prestige</li>
+    <li>dunkirk</li>
+
+    <h4>top 3 actors</h4>
+    <ol>
+        <li>Leonardo DiCaprio</li>
+        <li>Christian Bale</li>
+        <li>Tom Hanks</li>
+    </ol>
+</ol>
+
+<!---------------description lists------------------------>
+<h4>mythical creatures</h4>
+<dl>
+    <dt>vampire</dt>
+    <dd>A creature from folklore that subsists by feeding on the vital essence (generally in the form of blood) of the living.</dd>
+    <dt>werewolf</dt>
+    <dd>A human with the ability to shapeshift into a wolf or a hybrid wolf
+</dl>
+
+<!-- Explanation of lists:
+- Unordered List (<ul>): Used for lists where the order of items does not matter. Items are marked with bullet points.
+- Ordered List (<ol>): Used for lists where the order of items matters. Items are numbered.
+- List Item (<li>): Represents an individual item within both unordered and ordered lists.
+- Description List (<dl>): Used for a list of terms and their descriptions.
+- Description Term (<dt>): Represents a term in a description list.
+- Description Definition (<dd>): Provides the description or definition for the preceding term in a description list.
+-->
+    <br>
+
+<!---------------------how to make tables ------------------>
+
+<h4>store hours</h4>
+
+<table border="1" style="background-color: black">
+    <tr>
+        <th style="background-color: antiquewhite;">Monday</th>
+        <th style="background-color: antiquewhite;">Tuesday</th>
+        <th style="background-color: antiquewhite;">Wednesday</th>
+        <th style="background-color: antiquewhite;">Thursday</th>
+        <th style="background-color: antiquewhite;">Friday</th>
+        <th style="background-color: antiquewhite;">Saturday</th>
+        <th style="background-color: antiquewhite;">Sunday</th>
+    </tr>
+
+    <tr>
+        <th style="background-color: aqua;">5-7</th>
+        <th style="background-color: aqua;">5-7</th>
+        <th style="background-color: aqua;">5-7</th>
+        <th style="background-color: aqua;">5-7</th>
+        <th style="background-color: aqua;">5-7</th>
+        <th style="background-color: aqua;">8-5</th>
+        <th style="background-color: aqua;">closed</th>
+    </tr>
+</table>
+<!-- Explanation of table tags:
+- <table>: Defines the table element.
+- <tr> (Table Row): Defines a row in the table.
+- <th> (Table Header): Defines a header cell in the table, typically displayed in bold and centered.
+- <td> (Table Data): Defines a standard data cell in the table.
+-->
+    <br>
+    <br>
+
+<!--==========================--how to make Buttons ---=========================-->
+
+<button onclick="displayGreeting()" style="border-radius: 5px; background-color: azure; ">Click Me!</button>
+<p id="greeting">hello</p>
+
+
+<!--
+<script>
+    function displayGreeting() {
+        document.getElementById("greeting").innerHTML = "Welcome to our website!";
+    }
+</script>
+-->
+
+<!-- Explanation of button:
+- <button>: Defines a clickable button.-->
+</body>
+</html>
